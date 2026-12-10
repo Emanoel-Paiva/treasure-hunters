@@ -12,8 +12,8 @@ def cabecalho():
     print("="*16, "Treasure Hunters RPG - v0.1","="*15)
     print("="*60)
 
-def tempo():
-    time.sleep(3)
+def tempo(segundos=3):
+        time.sleep(segundos)
 
 def valida_escolha(opcao, primeiro, ultimo):
     while not opcao.isdigit() or int(opcao)>ultimo or int(opcao)<primeiro:

@@ -1,11 +1,8 @@
 import util, classes
 
 
-
-
-
 def main():
-    util.limpa_tela
+    util.limpa_tela()
     util.cabecalho()
     print("Bem-vindo ao Treasure Hunters RPG!")
     print("\nSelecione uma das opções abaixo para começar a jogar:")
